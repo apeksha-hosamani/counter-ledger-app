@@ -1,0 +1,9 @@
+{
+  "name": "Counter Ledger",
+  "short_name": "Ledger",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#18140f",
+  "theme_color": "#18140f",
+  "icons": []
+}
